@@ -1,0 +1,21 @@
+{
+  "name": "porsuk-ya-tutarsa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Eskişehir'de, Porsuk Çayı'nda geçen bir Three.js tekne oyunu",
+  "scripts": {
+    "dev": "vite --port 5190",
+    "build": "vite build",
+    "preview": "vite preview --port 5191"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^6.0.0",
+    "@fontsource-variable/fraunces": "^6.0.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
